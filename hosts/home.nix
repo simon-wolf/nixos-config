@@ -72,7 +72,7 @@
       gnome-obfuscate       # Censor private information in images
       simple-scan
       gnome-text-editor
-      libreoffice-fresh
+      libreoffice
       mongodb-compass
       maestral              # Dropbox
       maestral-gui
@@ -84,7 +84,7 @@
       xdg-utils
 
       # LaTeX
-      texlive.combined.scheme-full
+      texliveMedium
       texstudio
 
       # Other
