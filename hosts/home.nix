@@ -88,11 +88,12 @@
       texstudio
 
       # Other
-      (aspellWithDicts (dicts: with dicts; [ en en-computers en-science ]))
+      (aspellWithDicts (dicts: with dicts; [ en ]))
       bashmount             # Bash script for managing removable media with udisk
       evince                # GNOME document viewer
-      gcr                   # Provides org.gnome.keyring.SystemPrompter
+      gcr_4                 # Provides org.gnome.keyring.SystemPrompter
       gnome-keyring
+      sane-backends
       udisks                # Removable drive manipulation
     ];
 

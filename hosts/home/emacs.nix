@@ -27,8 +27,8 @@
           yasnippet
 
           # Elixir
-          elixir-ts-mode
-          heex-ts-mode
+          # elixir-ts-mode
+          # heex-ts-mode
 
           tree-sitter-langs
           (treesit-grammars.with-grammars (p: [
